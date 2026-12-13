@@ -245,10 +245,15 @@ exclude:
   - vendor
   - Gemfile
   - Gemfile.lock
+  - Gemfile.old
   - node_modules
   - package.json
   - package-lock.json
   - webpack.config.js
+  - npm-debug.log
+  - SECURITY-MAINTENANCE.md
+  - docs/vendor-assets.md
+  - scripts
   - "*.gemspec"
   - _js
   - _plugins
